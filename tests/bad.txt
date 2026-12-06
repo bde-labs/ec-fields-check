@@ -1,0 +1,12 @@
+samples/bad.json:SYN-BAD-FORMAT format error: B9 value '12.25' has more than one decimal place; round to the nearest tenth of a foot -> 12.3 (half-up rounding convention, not specified by FEMA)
+samples/bad.json:SYN-BAD-FORMAT format error: C2 datum 'NGVD 1929' differs from B11 datum 'NAVD 1988' with C2 conversion 'no'; C2 must use the same datum on which the BFE is based
+samples/bad.json:SYN-BAD-FORMAT format warning: A5 latitude '39.5043' has 4 decimal places; enter decimal degrees to at least six decimal places
+samples/bad.json:SYN-BAD-FORMAT format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
+samples/bad.json:SYN-BAD-OPENINGS format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
+samples/bad.json:SYN-BAD-OPENINGS openings error: A8.f is '500' but expected A8.d + A8.e = 540 sq ft (non-engineered sq in count 1:1 with rated sq ft per Technical Bulletin 1)
+samples/bad.json:SYN-BAD-DIAGRAM format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
+samples/bad.json:SYN-BAD-DIAGRAM diagram error: C2.b is 'N/A' for Building Diagram 5; C2.b is required for diagrams 2A through 9
+samples/bad.json:SYN-BAD-DIAGRAM diagram error: C2.c is 'N/A' for Building Diagram 5 in coastal zone VE seaward of LiMWA; C2.c is required
+samples/bad.json:SYN-BAD-GRADE format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
+samples/bad.json:SYN-BAD-GRADE grade error: C2.g (HAG 99.9) is below C2.f (LAG 100.0) (derived, not a FEMA rule)
+samples/bad.json:SYN-BAD-GRADE grade warning: H1.a (2.4) differs from C2.a - C2.f (2.0) by 0.4 (> 0.15); Section C prevails for insurance and compliance when both are present (derived, not a FEMA rule)
