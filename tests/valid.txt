@@ -1,0 +1,3 @@
+samples/valid.json:SYN-SLAB-3 format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
+samples/valid.json:SYN-CRAWL-8 format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
+samples/valid.json:SYN-VE-5 format info: Form FF-206-FY-22-152 printed expiration date 06/30/2026 applies to the blank form only; a form print date after 06/30/2026 is not a defect in a completed certificate
